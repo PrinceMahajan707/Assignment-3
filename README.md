@@ -1,2 +1,2 @@
 # Assignment-3
-FCP lab 
+FCP lab practicals
